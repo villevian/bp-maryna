@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="uk"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>1.3 A survey — Повторення на уроці</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--a:#f2884b;--al:#fff3ea;--b:#2f6fdb;--bl:#eef4ff;--g:#1f9d6b;--gl:#e8f7f0;--t:#1f2330;--m:#6b7183;--line:#ece6df}
+*{box-sizing:border-box}body{margin:0;font-family:Inter,system-ui,sans-serif;background:#fffaf6;color:var(--t);line-height:1.5}
+header{background:linear-gradient(120deg,#fff3ea,#eef4ff);padding:22px 20px;border-bottom:1px solid var(--line)}
+.wrap{max-width:860px;margin:0 auto;padding:0 18px}
+h1{margin:4px 0 0;font-size:26px}.tag{display:inline-block;background:var(--a);color:#fff;font-weight:800;font-size:12px;padding:3px 10px;border-radius:20px}
+nav{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0}
+nav button{border:2px solid var(--a);background:#fff;color:var(--a);border-radius:22px;padding:7px 14px;font-weight:800;cursor:pointer;font-family:inherit}
+nav button.on{background:var(--a);color:#fff}
+section{display:none;background:#fff;border:1px solid var(--line);border-radius:16px;padding:22px;margin-bottom:24px}section.on{display:block}
+h2{margin:0 0 6px;font-size:21px}.ins{color:var(--m);margin:0 0 16px}
+.card{border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin:10px 0;background:#fff}
+.q{font-size:19px;font-weight:600}
+.big{font-size:28px;font-weight:800;text-align:center;padding:30px 10px;min-height:120px}
+.en{color:var(--b)}.ua{color:var(--m)}
+.btn{border:0;background:var(--b);color:#fff;border-radius:10px;padding:10px 18px;font-weight:800;cursor:pointer;font-family:inherit;font-size:15px;margin:4px}
+.btn.l{background:var(--bl);color:var(--b)}.btn.a{background:var(--a)}
+.center{text-align:center}
+.hide{display:none}
+.frame{background:var(--al);border-left:4px solid var(--a);padding:10px 14px;border-radius:8px;margin:8px 0;font-weight:600}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}@media(max-width:680px){.grid{grid-template-columns:1fr}}
+.role{border-radius:14px;padding:16px}.r1{background:var(--bl)}.r2{background:var(--gl)}
+.ans{color:var(--g);font-weight:700}
+.prog{color:var(--m);font-size:14px}
+footer{text-align:center;color:var(--m);font-size:13px;padding:20px}
+a.home{color:var(--b);font-weight:700;text-decoration:none}
+</style></head><body>
+<header><div class="wrap"><span class="tag">НА УРОЦІ</span><h1>1.3 A survey — повторення</h1>
+<div class="ua">Повторюємо фрази з тексту і вчимося давати корисний відгук.</div></div></header>
+<div class="wrap">
+<p><a class="home" href="../../../">🏠 My dashboard</a></p>
+<nav>
+<button data-s="s1" class="on">1 Розминка</button><button data-s="s2">2 Фрази</button><button data-s="s3">3 Чому це корисно?</button><button data-s="s4">4 Опитування</button><button data-s="s5">5 Питання</button><button data-s="s6">★ suggest</button>
+</nav>
+
+<section id="s1" class="on"><h2>1 Розминка: твій робочий простір</h2>
+<p class="ins">Відповідай повними реченнями. Підказки — у рамці.</p>
+<div class="card q">Do you like working from home? Why?</div>
+<div class="card q">What do you have in your home office?</div>
+<div class="card q">What is a problem with your workspace?</div>
+<div class="card q">What do you want to buy or change?</div>
+<div class="frame">I like working from home because… · It is quiet / comfortable… · I have a problem with… · It is too small / slow / noisy. · I want to buy…</div>
+</section>
+
+<section id="s2"><h2>2 Фрази з тексту</h2>
+<p class="ins">Бачиш українською — скажи англійською. Потім натисни «Показати».</p>
+<div class="prog" id="p2"></div>
+<div class="card big"><div class="ua" id="ua2"></div><div class="en hide" id="en2"></div></div>
+<div class="center"><button class="btn l" id="show2">Показати</button><button class="btn" id="next2">Далі →</button><button class="btn a" id="mix2">🔀 Перемішати</button></div>
+</section>
+
+<section id="s3"><h2>3 Чому корисно писати про шум в офісі?</h2>
+<p class="ins">Ти вже сказала це українською в домашці. Тепер англійською.</p>
+<div class="card ua">«Шум заважає розмові з клієнтами. Клієнт може нервувати і навіть відмовитися від послуг.»</div>
+<div class="frame">It’s useful because… · Noise is a problem for… · A client can get… · …and leave. · A quiet room for calls would help.</div>
+<div class="center"><button class="btn l" data-t="m3">Показати приклад</button></div>
+<div class="card en hide" id="m3">It’s useful because noise is a problem for calls with clients. A client can get nervous and leave. A quiet room for calls would help.</div>
+</section>
+
+<section id="s4"><h2>4 Опитування на дзвінку</h2>
+<p class="ins">Рольова гра. Спочатку Марина — співробітник, потім міняємося.</p>
+<div class="grid">
+<div class="role r1"><b>👩‍💼 Team lead</b><p>Ти проводиш опитування команди.</p>
+<div class="frame">We have a short survey. It takes about 5 minutes.<br>What works well for you?<br>Do you have a problem with…?<br>What do you suggest?<br>Thank you for your feedback!</div></div>
+<div class="role r2"><b>🙋 Employee</b><p>Дай корисний відгук: <b>що працює → проблема (конкретно!) → пропозиція</b>.</p>
+<div class="frame">What works well is…<br>I have a problem with… (when? how much?)<br>I suggest + -ing… / A … would help.</div></div>
+</div>
+<p class="ins" style="margin-top:14px">Теми для відгуку:</p>
+<div class="card">☕ the kitchen area · 💻 laptops and monitors · 📅 meetings · 🔇 noise in the open space · 🏠 working from home</div>
+<div class="card ua">Не «The office is bad» ❌ → «It’s very noisy in the open space before 11.» ✅</div>
+</section>
+
+<section id="s5"><h2>5 Склади питання</h2>
+<p class="ins">Ти — team lead. Склади питання з цих слів, потім перевір.</p>
+<div id="qs"></div>
+</section>
+
+<section id="s6"><h2>★ suggest + -ing</h2>
+<p class="ins">У домашці ти написала: <b>I suggest making them 1 hour.</b> 👏 Це правильно! Після <b>suggest</b> — дієслово з <b>-ing</b>.</p>
+<div id="sg"></div>
+</section>
+</div>
+<footer>Valentyna Hordiienko · Middle Learning Architect</footer>
+<script>
+document.querySelectorAll("nav button").forEach(b=>b.onclick=()=>{document.querySelectorAll("nav button,section").forEach(e=>e.classList.remove("on"));b.classList.add("on");document.getElementById(b.dataset.s).classList.add("on");scrollTo(0,0)});
+document.querySelectorAll("[data-t]").forEach(b=>b.onclick=()=>document.getElementById(b.dataset.t).classList.toggle("hide"));
+let C=[["розіслати коротке опитування","send out a short survey"],["заповнити опитування","fill in the survey"],["це займає приблизно 5 хвилин","it takes about 5 minutes"],["зробити наш офіс і роботу кращими","make our office and our work better"],["забронювати ще одну переговорну","book a second meeting room"],["будь чесним","be honest"],["будь конкретним","be specific"],["у мене проблема з шумом","I have a problem with noise"],["в опен-спейсі","in the open space"],["запропонувати ідею","suggest an idea"],["придумати рішення","think of a solution"],["тиха кімната для дзвінків","a quiet room for calls"],["що працює добре","what works well"],["кухня (зона кухні)","the kitchen area"],["до п’ятниці","by Friday"],["дати відгук","give feedback"],["Дякую за твій відгук!","Thank you for your feedback!"]];
+let i=0;const ua=document.getElementById("ua2"),en=document.getElementById("en2"),p=document.getElementById("p2");
+function sh(){ua.textContent=C[i][0];en.textContent=C[i][1];en.classList.add("hide");p.textContent=(i+1)+" / "+C.length}
+document.getElementById("show2").onclick=()=>en.classList.remove("hide");
+document.getElementById("next2").onclick=()=>{i=(i+1)%C.length;sh()};
+document.getElementById("mix2").onclick=()=>{C.sort(()=>Math.random()-.5);i=0;sh()};
+C.sort(()=>Math.random()-.5);sh();
+const Q=[["how long / the survey / take?","How long does the survey take?"],["what / work well / for you?","What works well for you?"],["you / have a problem / with noise?","Do you have a problem with noise?"],["what / you / suggest?","What do you suggest?"],["your laptop / work / well?","Does your laptop work well?"],["when / you / need / a quiet room?","When do you need a quiet room?"]];
+document.getElementById("qs").innerHTML=Q.map((q,k)=>`<div class="card"><span class="q">${k+1}. ${q[0]}</span> <button class="btn l" data-t="qa${k}">Перевірити</button><div class="ans hide" id="qa${k}">${q[1]}</div></div>`).join("");
+const S=[["Meetings are too long. I suggest … (make) them shorter.","I suggest making them shorter."],["My laptop is slow. I suggest … (ask) IT for help.","I suggest asking IT for help."],["It’s noisy. I suggest … (book) a quiet room for calls.","I suggest booking a quiet room for calls."],["We have no ideas. I suggest … (send out) a short survey.","I suggest sending out a short survey."]];
+document.getElementById("sg").innerHTML=S.map((q,k)=>`<div class="card"><span class="q">${k+1}. ${q[0]}</span> <button class="btn l" data-t="sa${k}">Перевірити</button><div class="ans hide" id="sa${k}">${q[1]}</div></div>`).join("");
+document.querySelectorAll("[data-t]").forEach(b=>b.onclick=()=>document.getElementById(b.dataset.t).classList.toggle("hide"));
+</script></body></html>
